@@ -1,0 +1,16 @@
+AuthorName: Powerkrieger
+License: MIT
+Categories:
+  - Games
+WebSite: https://math-doko.powerizzle.de/app
+
+Name: MatheKopf
+Summary: Scoring and stats for your Doppelkopf group
+Description: |-
+  Keep score for your Doppelkopf rounds and see how the group is doing.
+
+  Enter each game by the official rules plus your own house rules — per-player
+  announcements, Schweinchen, solos, Feigheit — and the app works out the points.
+  It tracks seasons and league tables, partner and opponent stats, streaks and
+  more. You log in to your group with a code; everything syncs through your
+  group's own server.

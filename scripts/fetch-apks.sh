@@ -16,3 +16,10 @@ grep -vE '^\s*(#|$)' apps.txt | while read -r repo assets; do
     echo "got ${repo#*/} $tag $asset"
   done
 done
+
+# MathKopf is built from a private GitLab and published on powerizzle, not GitHub, so it isn't in
+# apps.txt. Two packages from the same code: the hand-entry build (de.powerizzle.mathkopf, the same
+# APK the website serves) and the recognition build (de.powerizzle.mathkopf.recognition).
+mk="https://math-doko.powerizzle.de/download"
+curl -fsSL -o "repo/mathkopf.apk"             "$mk/mathkopf.apk"             && echo "got mathkopf (slim)"
+curl -fsSL -o "repo/mathkopf-recognition.apk" "$mk/mathkopf-recognition.apk" && echo "got mathkopf (recognition)"

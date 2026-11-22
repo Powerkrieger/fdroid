@@ -1,0 +1,18 @@
+AuthorName: Powerkrieger
+License: MIT
+Categories:
+  - Games
+WebSite: https://math-doko.powerizzle.de/app
+
+Name: MatheKopf Erkennung
+Summary: Doppelkopf scoring and stats, with card recognition
+Description: |-
+  The MatheKopf Doppelkopf scorer, plus card recognition: read the cards in your
+  hand from a photo, on the phone and offline, to enter a game faster.
+
+  Keep score by the official rules plus your house rules, with seasons, league
+  tables, partner and opponent stats and more. You log in to your group with a
+  code; everything syncs through your group's own server.
+
+  This build installs alongside the hand-entry MatheKopf (it has its own app id),
+  so you can keep both on one phone.
