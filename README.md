@@ -12,6 +12,8 @@ Self-hosted [F-Droid](https://f-droid.org) repository for the apps at
 APK of each app's latest GitHub release (`scripts/fetch-apks.sh`, apps listed in `apps.txt`),
 runs `fdroid update` to build and sign the index, and deploys `repo/` plus `pages/` to GitHub
 Pages. Nothing is stored in git except metadata; the APKs stay signed with each app's own key.
+FoodTrack's repo is private, so the download uses the `RELEASES_TOKEN` secret, a fine-grained token
+with read-only Contents access to it; without that secret the run skips FoodTrack and publishes the rest.
 
 App texts live in `metadata/<applicationId>.yml`, categories in `config/categories.yml`. fdroidserver
 doesn't take icons from APKs, so each app has `metadata/<applicationId>/en-US/icon.png`, rendered

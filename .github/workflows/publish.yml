@@ -31,7 +31,9 @@ jobs:
 
       - name: Download release APKs
         env:
-          GH_TOKEN: ${{ github.token }}
+          # github.token only reaches this repo; RELEASES_TOKEN (fine-grained, Contents: read on the
+          # private app repos such as FoodTrack) lets their releases in too.
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN || github.token }}
         run: scripts/fetch-apks.sh
 
       - name: Decode index signing key
