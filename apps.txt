@@ -6,6 +6,7 @@ Powerkrieger/EnergieExam       energieberatung.apk
 Powerkrieger/FoodTrack         foodtrack.apk
 Powerkrieger/GasTrack          app-release.apk
 Powerkrieger/GyroBoat          gyroboat.apk
+Powerkrieger/LinuxFitTrainer   linuxfittrainer.apk
 Powerkrieger/Musikster         musikster-musikster-release.apk
 Powerkrieger/NFLunkyBall       nflunkyball.apk
 Powerkrieger/PowerUpGolf       powerupgolf.apk

@@ -1,0 +1,14 @@
+AuthorName: Powerkrieger
+License: MIT
+Categories:
+  - Education
+WebSite: https://github.com/Powerkrieger/LinuxFitTrainer
+SourceCode: https://github.com/Powerkrieger/LinuxFitTrainer
+IssueTracker: https://github.com/Powerkrieger/LinuxFitTrainer/issues
+
+Name: LinuxFit Trainer
+Summary: 'Drill the commands, flags and argument order for the LFCS exam'
+Description: |-
+  Short daily lessons for the Linux Foundation Certified System Administrator (LFCS) exam, for Ubuntu/Debian: build the right command from tokens, pick the right option or path, and read why. Every answer links to the exact man page, bundled offline.
+
+  Covers all five exam domains, weighted like the exam, with spaced repetition, a daily goal, streaks, topic mastery and an exam-readiness meter. No lives, no ads, no network access.
