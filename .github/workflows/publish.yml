@@ -34,6 +34,8 @@ jobs:
           # github.token only reaches this repo; FOOD_TRACK_RELEASE_TOKEN (fine-grained, Contents: read on the
           # private FoodTrack repo) lets its releases in too.
           GH_TOKEN: ${{ secrets.FOOD_TRACK_RELEASE_TOKEN || github.token }}
+          # Own token for the private LinuxFitTrainer repo; scripts/fetch-apks.sh uses it only for that repo.
+          LINUX_FIT_TRAINER_RELEASE_TOKEN: ${{ secrets.LINUX_FIT_TRAINER_RELEASE_TOKEN }}
         run: scripts/fetch-apks.sh
 
       - name: Decode index signing key

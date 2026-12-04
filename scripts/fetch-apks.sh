@@ -4,8 +4,17 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p repo
+DEFAULT_GH_TOKEN="${GH_TOKEN:-}"
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
+# Private repos can have their own read-only token (see README); the others use GH_TOKEN.
+token_for() {
+  case "$1" in
+    Powerkrieger/LinuxFitTrainer) echo "${LINUX_FIT_TRAINER_RELEASE_TOKEN:-}" ;;
+  esac
+}
 grep -vE '^\s*(#|$)' apps.txt | while read -r repo assets; do
+  t=$(token_for "$repo"); t="${t:-$DEFAULT_GH_TOKEN}"
+  if [ -n "$t" ]; then export GH_TOKEN="$t"; else unset GH_TOKEN; fi
   tag=$(gh release view -R "$repo" --json tagName -q .tagName 2>/dev/null) || { echo "skip $repo: no release"; continue; }
   have=$(gh release view "$tag" -R "$repo" --json assets -q '.assets[].name')
   for asset in $assets; do

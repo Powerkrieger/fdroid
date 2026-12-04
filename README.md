@@ -14,6 +14,8 @@ runs `fdroid update` to build and sign the index, and deploys `repo/` plus `page
 Pages. Nothing is stored in git except metadata; the APKs stay signed with each app's own key.
 FoodTrack's repo is private, so the download uses the `FOOD_TRACK_RELEASE_TOKEN` secret, a fine-grained token
 with read-only Contents access to it; without that secret the run skips FoodTrack and publishes the rest.
+LinuxFitTrainer is private too and has its own token, `LINUX_FIT_TRAINER_RELEASE_TOKEN` (same kind, only that
+repo); `scripts/fetch-apks.sh` maps it to the repo in `token_for`. Add a line there for the next private app.
 
 App texts live in `metadata/<applicationId>.yml`, categories in `config/categories.yml`. fdroidserver
 doesn't take icons from APKs, so each app has `metadata/<applicationId>/en-US/icon.png`, rendered
